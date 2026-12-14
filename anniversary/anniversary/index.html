@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Anniversary, Lenlen 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@300;400;500;600&family=Caveat:wght@500&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Curtain intro -->
+<div class="curtains" id="curtains">
+  <div class="curtain left"></div>
+  <div class="curtain right"></div>
+  <button class="curtain-btn" id="openCurtain">✦ Tap to open ✦</button>
+</div>
+
+<canvas id="petals"></canvas>
+
+<!-- Navbar -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="brand-heart">♥</span> <span id="brandName">Anniversary</span></a>
+  <button class="nav-toggle" id="navToggle" type="button" aria-controls="mainNav" aria-expanded="false">Menu</button>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="#bouquets">Bouquets</a>
+    <a href="#december">December</a>
+    <a href="#memories">Memories</a>
+    <a href="#gifts">Gifts</a>
+    <a href="#sunset">Sunset</a>
+    <a href="#little">Little Things</a>
+    <a href="#promise">Promise</a>
+  </nav>
+  <a class="btn btn-small" href="#promise">Our Letter</a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="scene hero-scene" data-scene></div>
+  <div class="hero-inner">
+    <span class="pill" id="heroEyebrow">December 15</span>
+    <h1 class="script glow-title">Happy<br>Anniversary</h1>
+    <p class="hero-sub" id="heroSub">Flowers that glow, petals that drift, and a promise for every tomorrow.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#bouquets">Open the bouquets ↓</a>
+      <a class="btn btn-ghost" href="#promise">Our letter</a>
+      <button class="btn btn-ghost" id="bloomButton" type="button">Make flowers bloom ✿</button>
+    </div>
+    <div class="countdown" id="countdown"></div>
+  </div>
+  <div class="orb" id="orb"><span class="orb-glow"></span><img id="orbImg" src="images/bouquet.jpg" alt="Bouquet"><div class="fairy" id="fairy"></div></div>
+  <button class="hero-arrow l" id="orbPrev" aria-label="Previous">‹</button>
+  <button class="hero-arrow r" id="orbNext" aria-label="Next">›</button>
+  <div class="lights" id="lights"></div>
+</section>
+
+<!-- BOUQUET COVERFLOW -->
+<section class="section flow" id="bouquets">
+  <div class="scene dim" data-scene></div>
+  <div class="flow-inner">
+    <span class="pill">for Lenlen · flowers for you</span>
+    <h2 class="script big">Four little love letters</h2>
+    <div class="coverflow" id="coverflow"></div>
+    <div class="cf-info" id="cfInfo"><small id="cfNo"></small><h3 id="cfTitle"></h3><p id="cfText"></p></div>
+    <div class="car-ctrl">
+      <button id="prev" aria-label="Previous">‹</button>
+      <div class="dots" id="dots"></div>
+      <button id="next" aria-label="Next">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- DECEMBER MOODBOARD -->
+<section class="section paper" id="december">
+  <p class="tag">our month of love</p>
+  <h2 class="script big rose">December moodboard</h2>
+  <div class="board">
+    <figure class="polaroid p1"><img src="images/selfie-siemreap.jpg" alt="Siem Reap" data-zoom loading="lazy" decoding="async"><figcaption>Siem Reap, with you ♡</figcaption></figure>
+    <div class="note n1"><b class="hand">my heart is full of love</b></div>
+    <div class="calendar">
+      <h4>December</h4>
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+    <figure class="polaroid p2"><img src="images/us-tv-shelf.jpg" alt="Us" data-zoom loading="lazy" decoding="async"><figcaption>little place, big memories</figcaption></figure>
+    <figure class="polaroid p3"><img src="images/walking.jpg" alt="Walking together" data-zoom loading="lazy" decoding="async"><figcaption>side by side</figcaption></figure>
+    <div class="note n2"><p class="hand">Every year with you feels like the best chapter yet.</p></div>
+    <div class="note n3"><p class="hand">short and sweet</p></div>
+    <div class="heart-float h1">♥</div><div class="heart-float h2">♥</div>
+  </div>
+</section>
+
+<!-- MEMORIES -->
+<section class="section memories" id="memories">
+  <p class="tag">little moments we kept</p>
+  <h2 class="script big rose">Our little memories</h2>
+  <p class="sub dark">Dinners, silly filters, photobooth strips and hands held in the aisle — every ordinary day with you is my favourite.</p>
+  <div class="mgrid">
+    <figure class="mem"><img src="images/photobooth.jpg" alt="Photobooth" data-zoom loading="lazy"><figcaption>say cheese ♡</figcaption></figure>
+    <figure class="mem"><img src="images/bear-selfie.jpg" alt="Bear filter" data-zoom loading="lazy"><figcaption>our silly faces</figcaption></figure>
+    <figure class="mem"><img src="images/holding-hands.jpg" alt="Holding hands" data-zoom loading="lazy"><figcaption>hand in hand, always</figcaption></figure>
+    <figure class="mem"><img src="images/korean-feast.jpg" alt="Korean feast" data-zoom loading="lazy"><figcaption>our favourite feast</figcaption></figure>
+    <figure class="mem"><img src="images/surprise-gifts.jpg" alt="Surprise gifts" data-zoom loading="lazy"><figcaption>little surprises</figcaption></figure>
+    <figure class="mem"><img src="images/pizza-wings.jpg" alt="Pizza and wings" data-zoom loading="lazy"><figcaption>date night bites</figcaption></figure>
+  </div>
+  <h3 class="script clips-title">Little moments in motion</h3>
+  <div class="clips">
+    <figure class="clip"><video src="videos/clip1.mp4" poster="images/clip1-poster.jpg" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Sound">🔇</button><figcaption>just you ♡</figcaption></figure>
+    <figure class="clip"><video src="videos/clip2.mp4" poster="images/clip2-poster.jpg" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Sound">🔇</button><figcaption>us, being silly</figcaption></figure>
+  </div>
+</section>
+
+<!-- GIFTS -->
+<section class="section night" id="gifts">
+  <p class="tag gold">for you, always</p>
+  <h2 class="script big">Six ways I say I love you</h2>
+  <div class="grid6" id="gifts6"></div>
+</section>
+
+<!-- SUNSET -->
+<section class="section sunset" id="sunset">
+  <h2 class="script big">Love at sunset</h2>
+  <p class="sub">Some evenings are made only of pink light, flowers and the sound of the sea.</p>
+  <div class="cover" id="cover">
+    <div class="card" style="background-image:url(images/lake.jpg)" data-zoom="images/lake.jpg"><span>Quiet Lake</span></div>
+    <div class="card center" style="background-image:url(images/sunset-roses.jpg)" data-zoom="images/sunset-roses.jpg"><span>Golden Hour</span></div>
+    <div class="card" style="background-image:url(images/us-ruins.jpg)" data-zoom="images/us-ruins.jpg"><span>Together in Pink</span></div>
+  </div>
+</section>
+
+<!-- LITTLE THINGS -->
+<section class="section peach" id="little">
+  <p class="tag">little gifts</p>
+  <h2 class="script big rose">Little things, big love</h2>
+  <p class="sub dark">Velvet boxes, cherries and handwritten notes — unwrap them one by one.</p>
+  <svg class="ribbon" viewBox="0 0 1200 160" preserveAspectRatio="none"><path d="M0,60 C200,160 400,-20 600,70 S1000,150 1200,40" fill="none" stroke="#9b1b3a" stroke-width="14" stroke-linecap="round"/></svg>
+  <div class="hang">
+    <div class="tagcard" style="--r:-6deg">you are so loved</div>
+    <div class="tagcard" style="--r:4deg">little things bring big happiness</div>
+    <div class="tagcard" style="--r:-3deg">still my favorite person</div>
+    <div class="tagcard" style="--r:6deg">home is wherever you are</div>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section class="section final" id="promise">
+  <div class="giftbox" id="giftbox" aria-hidden="true"><div class="lid"></div><div class="box"></div></div>
+  <div class="quote-card">
+    <span class="q-heart">♥</span>
+    <h2 class="serif">“You are my today<br>and all of my tomorrows.”</h2>
+    <p class="khmer-line" id="promiseSub">Happy Anniversary, Lenlen. I love you.</p>
+    <button class="btn" id="openLetter">Open with love ›</button>
+  </div>
+</section>
+
+<div class="theme-pill"><span>✦ Lenlen</span><b>♥ Anniversary</b></div>
+
+<footer>Made with ♥ for <span id="footNames">Lenlen</span></footer>
+
+<!-- Letter modal -->
+<div class="modal" id="modal">
+  <div class="letter">
+    <button class="close" id="closeLetter" aria-label="Close">×</button>
+    <h3 class="script" id="letterTitle">My love,</h3>
+    <div id="letterBody"></div>
+    <p class="sign" id="letterSign">Forever yours</p>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<audio id="backgroundMusic" src="song/anniversary-song.mp3" autoplay loop preload="none"></audio>
+<button class="music-toggle" id="musicToggle" type="button" aria-label="Play anniversary music" title="Play anniversary music" aria-pressed="false">♫</button>
+
+<script src="script.js"></script>
+</body>
+</html>
